@@ -1,0 +1,23 @@
+# Local defaults. Do not put API keys or other secrets in this file.
+# Secrets belong in CS2SS_MASTER_KEY / the settings API, which encrypts them at rest.
+
+server:
+  host: 127.0.0.1
+  port: 8765
+
+limits:
+  max_concurrent_jobs: 2
+  max_concurrent_gpu_jobs: 1
+  max_ram_mb: 16384
+  max_vram_mb: 12288
+  max_api_spend_usd: 25
+  default_timeout_seconds: 300
+  max_upload_bytes: 33554432
+  max_zip_bytes: 67108864
+
+cors:
+  origins:
+    - http://localhost:5173
+    - http://127.0.0.1:5173
+    - http://localhost:4173
+    - http://127.0.0.1:4173
